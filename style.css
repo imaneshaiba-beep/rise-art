@@ -33,13 +33,6 @@
   font-display: swap;
 }
 
-/* Lamoric Rowen n'a pas le « Ō » : on le prend dans Editorial New */
-@font-face {
-  font-family: 'Lamoric Rowen';
-  src: url('fonts/EditorialNew-Regular.otf') format('opentype');
-  unicode-range: U+014C, U+014D;
-}
-
 /* ── VARIABLES ──────────────────────────────────────────── */
 :root {
   --noir: #020202;

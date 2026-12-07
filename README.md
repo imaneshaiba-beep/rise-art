@@ -1,6 +1,6 @@
 # Rise Art — Japonisme
 
-A Japanese woodblock print gallery revisited in a contemporary way: eight ukiyo-e prints, neon colours, a scrolling panorama and a 3D spiral.
+A Japanese woodblock print gallery revisited in a contemporary way: eight Japanese woodblock prints, neon colours, a scrolling panorama and a 3D spiral.
 
 **Live site → [shaiba-imane-rise-art.vercel.app](https://shaiba-imane-rise-art.vercel.app)**
 
@@ -52,5 +52,5 @@ Lamoric Rowen, Editorial New and Vigran Maroll are **not included**: their licen
 
 ## Credits
 
-Original prints by Utamaro, Kunisada, Toshikata, Hiroshige, Hiroshige II and Hokusai (public domain).
+Prints by Utamaro, Kunisada, Toshikata, Hiroshige II, Hokusai and Kawase Hasui.
 Design, neon compositions and development: **Shaiba Imane**. All rights reserved.
