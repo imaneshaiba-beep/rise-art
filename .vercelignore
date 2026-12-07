@@ -1,0 +1,12 @@
+.claude
+.DS_Store
+.env*
+# fichiers sources lourds : le site utilise img/web/
+img/*_fluo.png
+img/*_originale.png
+img/planche_composition.png
+img/hero_scroll_horizontal.png
+docs
+README.md
+.editorconfig
+.gitignore

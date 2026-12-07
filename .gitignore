@@ -1,0 +1,20 @@
+# secrets and local settings: never published
+.env
+.env.*
+.vercel/
+.claude/
+
+# system and tooling
+.DS_Store
+node_modules/
+*.log
+
+# licensed fonts (personal / demo licences): used by the deployed site, not redistributed here
+fonts/*.ttf
+fonts/*.otf
+
+# heavy source artwork: the site only serves img/web/ and img/hero/
+img/*_fluo.png
+img/*_originale.png
+img/planche_composition.png
+img/hero_scroll_horizontal.png
