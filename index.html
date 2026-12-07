@@ -14,9 +14,16 @@
   <link rel="icon" href="favicon.ico" sizes="32x32" />
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+  <link rel="preload" href="fonts/LamoricRowen.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="preload" href="fonts/VigranMaroll.ttf" as="font" type="font/ttf" crossorigin />
   <link rel="stylesheet" href="fonts/google.css" />
   <link rel="stylesheet" href="style.css" />
-  <script>document.documentElement.dataset.js = ''</script>
+  <script>
+    document.documentElement.dataset.js = '';
+    // le chargement attend les polices puis les images (js/loader.js) ; secours si un script échoue
+    document.documentElement.dataset.chargement = 'polices';
+    setTimeout(() => delete document.documentElement.dataset.chargement, 6000);
+  </script>
 </head>
 <body class="page--home">
   <a class="skip-link" href="#contenu">Aller au contenu</a>

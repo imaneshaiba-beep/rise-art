@@ -26,8 +26,8 @@ export function initWorksPreview() {
     lien.addEventListener('mouseleave', () => apercu.classList.remove('works__preview--visible'));
     lien.addEventListener('mousemove', e => {
       // à droite du curseur, sans jamais sortir de la fenêtre
-      const x = Math.min(e.clientX + 30, window.innerWidth - 280);
-      const y = borne(e.clientY - 175, 10, window.innerHeight - 360);
+      const x = Math.min(e.clientX + 30, window.innerWidth - apercu.offsetWidth - 20);
+      const y = borne(e.clientY - apercu.offsetHeight / 2, 10, window.innerHeight - apercu.offsetHeight - 10);
       apercu.style.translate = `${x}px ${y}px`;
     });
   });
